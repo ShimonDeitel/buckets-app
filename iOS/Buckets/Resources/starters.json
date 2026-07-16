@@ -1,0 +1,14 @@
+[
+  { "name": "Vacation",        "icon": "airplane",      "target": 2000, "recurring": 200 },
+  { "name": "Car repair",      "icon": "car",           "target": 800,  "recurring": 75  },
+  { "name": "Emergency fund",  "icon": "cross.case",    "target": 1000, "recurring": 100 },
+  { "name": "Holidays",        "icon": "gift",          "target": 600,  "recurring": 50  },
+  { "name": "New laptop",      "icon": "bag",           "target": 1500, "recurring": 150 },
+  { "name": "Home repairs",    "icon": "house",         "target": 1200, "recurring": 100 },
+  { "name": "Birthday gifts",  "icon": "gift",          "target": 300,  "recurring": 25  },
+  { "name": "Pet care",        "icon": "pawprint",      "target": 500,  "recurring": 40  },
+  { "name": "Annual insurance","icon": "cross.case",    "target": 900,  "recurring": 75  },
+  { "name": "Tuition",         "icon": "graduationcap", "target": 3000, "recurring": 250 },
+  { "name": "New phone",       "icon": "cart",          "target": 1000, "recurring": 80  },
+  { "name": "Wedding",         "icon": "heart",         "target": 5000, "recurring": 400 }
+]

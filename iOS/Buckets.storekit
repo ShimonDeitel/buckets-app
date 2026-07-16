@@ -1,0 +1,40 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "BUCKETS_STOREKIT_CONFIG",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : true,
+      "internalID" : "buckets_pro_unlock_id",
+      "localizations" : [
+        {
+          "description" : "Unlock unlimited buckets, automatic roll-forward rules, full ledger history and sharing. One-time purchase.",
+          "displayName" : "Buckets Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "buckets_pro_unlock",
+      "referenceName" : "Buckets Pro Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
